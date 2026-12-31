@@ -1,0 +1,43 @@
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin: 0 0 1.5rem;
+}
+.profile-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: .5rem .75rem;
+  border: 1px solid #dce1e6;
+  border-radius: 6px;
+  background: #fafbfc;
+  color: #424b55;
+  font-size: .85rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
+}
+.profile-button:hover,
+.profile-button:focus-visible {
+  border-color: #267cb9;
+  background: #f0f7fc;
+  color: #267cb9;
+  font-weight: 500;
+  text-decoration: none;
+}
+.profile-button:focus-visible {
+  outline: 2px solid #267cb9;
+  outline-offset: 3px;
+}
+.profile-icon { flex: 0 0 20px; }
+.arxiv-wordmark { font-family: Georgia, serif; font-size: 1.05rem; line-height: 1; }
+.arxiv-wordmark > span { color: #a12a32; }
+.research-links { margin: .75rem 0 1.5rem; }
+@media (prefers-reduced-motion: reduce) {
+  .profile-button { transition: none; }
+}

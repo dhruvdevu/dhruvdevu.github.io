@@ -1,3 +1,17 @@
 title: Dhruv Devulapalli
-description: PhD Student at UMD
+description: Senior Research Scientist at IonQ
 theme: jekyll-theme-minimal
+url: https://dhruvd.dev
+repository: dhruvdevu/dhruvdevu.github.io
+author: Dhruv Devulapalli
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - bin

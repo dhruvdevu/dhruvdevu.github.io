@@ -1,0 +1,216 @@
+# Papers are grouped and ordered by arxiv_date (first arXiv appearance), newest first.
+# date preserves publication metadata; keep dates and identifiers quoted.
+- title: "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times"
+  authors:
+    - "Aharon Brodutch"
+    - "Andrii Maksymov"
+    - "Dhruv Devulapalli"
+    - "Jeremy Sage"
+    - "John Chiaverini"
+    - "Nicolas Delfosse"
+  date: "2026-12-10"
+  venue: "arXiv preprint"
+  arxiv: "2612.17131"
+  conferences: []
+  sources:
+    - "https://arxiv.org/abs/2612.17131"
+  arxiv_date: "2026-12-10"
+
+- title: "Logical Compiler for Pauli-based Computation with QLDPC Codes"
+  authors:
+    - "Pratyush Anand"
+    - "Dhruv Devulapalli"
+    - "Brendan Pankovich"
+    - "Dirk R. Englund"
+    - "Johannes Borregaard"
+  date: "2026-12-08"
+  venue: "arXiv preprint"
+  arxiv: "2612.14103"
+  conferences: []
+  sources:
+    - "https://arxiv.org/abs/2612.14103"
+  arxiv_date: "2026-12-08"
+
+- title: "Low-depth fermion routing without ancillas"
+  authors:
+    - "Nathan Constantinides"
+    - "Jeffery Yu"
+    - "Dhruv Devulapalli"
+    - "Ali Fahimniya"
+    - "Luke Schaeffer"
+    - "Andrew M. Childs"
+    - "Michael J. Gullans"
+    - "Alexander Schuckert"
+    - "Alexey V. Gorshkov"
+  date: "2025-10-28"
+  venue: "arXiv preprint"
+  arxiv: "2510.05099"
+  conferences: []
+  arxiv_date: "2025-10-06"
+  sources:
+    - "https://arxiv.org/abs/2510.05099"
+
+- title: "A vapor-cavity-QED system for quantum computation and communication"
+  authors:
+    - "Sharoon Austin"
+    - "Dhruv Devulapalli"
+    - "Khoi Hoang"
+    - "Feng Zhou"
+    - "Kartik Srinivasan"
+    - "Alexey V. Gorshkov"
+  date: "2026-04-28"
+  venue: "Physical Review Research"
+  arxiv: "2509.19432"
+  conferences: []
+  volume: "8"
+  issue: "2"
+  pages: "023082"
+  doi: "10.1103/fbz4-s3by"
+  sources:
+    - "https://arxiv.org/abs/2509.19432"
+    - "https://doi.org/10.1103/fbz4-s3by"
+  arxiv_date: "2025-09-23"
+
+- title: "The Complexity of Thermalization in Finite Quantum Systems"
+  authors:
+    - "Dhruv Devulapalli"
+    - "T. C. Mooney"
+    - "James D. Watson"
+  date: "2026-01-02"
+  venue: "arXiv preprint"
+  arxiv: "2507.00405"
+  conferences:
+    - "QIP 2026"
+  arxiv_date: "2025-07-01"
+  sources:
+    - "https://arxiv.org/abs/2507.00405"
+
+- title: "Quantum Routing and Entanglement Dynamics Through Bottlenecks"
+  authors:
+    - "Dhruv Devulapalli"
+    - "Chao Yin"
+    - "Andrew Y. Guo"
+    - "Eddie Schoute"
+    - "Andrew M. Childs"
+    - "Alexey V. Gorshkov"
+    - "Andrew Lucas"
+  date: "2026-01-15"
+  venue: "PRX Quantum"
+  volume: "7"
+  issue: "1"
+  pages: "010310"
+  doi: "10.1103/7b1x-hjcy"
+  arxiv: "2505.16948"
+  conferences:
+    - "SQuInt 2024"
+    - "QCTIP 2025"
+    - "TQC 2025"
+  arxiv_date: "2025-05-22"
+  sources:
+    - "https://arxiv.org/abs/2505.16948"
+
+- title: "Optimal Routing Protocols for Reconfigurable Atom Arrays"
+  authors:
+    - "Nathan Constantinides"
+    - "Ali Fahimniya"
+    - "Dhruv Devulapalli"
+    - "Dolev Bluvstein"
+    - "Michael J. Gullans"
+    - "J. V. Porto"
+    - "Andrew M. Childs"
+    - "Alexey V. Gorshkov"
+  date: "2024-11-07"
+  venue: "arXiv preprint"
+  arxiv: "2411.05061"
+  conferences: []
+  arxiv_date: "2024-11-07"
+  sources:
+    - "https://arxiv.org/abs/2411.05061"
+
+- title: "Toward a 2D Local Implementation of Quantum Low-Density Parity-Check Codes"
+  authors:
+    - "Noah Berthusen"
+    - "Dhruv Devulapalli"
+    - "Eddie Schoute"
+    - "Andrew M. Childs"
+    - "Michael J. Gullans"
+    - "Alexey V. Gorshkov"
+    - "Daniel Gottesman"
+  date: "2025-01-09"
+  venue: "PRX Quantum"
+  volume: "6"
+  issue: "1"
+  pages: "010306"
+  doi: "10.1103/PRXQuantum.6.010306"
+  arxiv: "2404.17676"
+  conferences:
+    - "TQC 2024"
+  arxiv_date: "2024-04-26"
+  sources:
+    - "https://arxiv.org/abs/2404.17676"
+
+- title: "Efficiently Verifiable Quantum Advantage on Near-Term Analog Quantum Simulators"
+  authors:
+    - "Zhenning Liu"
+    - "Dhruv Devulapalli"
+    - "Dominik Hangleiter"
+    - "Yi-Kai Liu"
+    - "Alicia J. Kollár"
+    - "Alexey V. Gorshkov"
+    - "Andrew M. Childs"
+  date: "2025-03-05"
+  venue: "PRX Quantum"
+  volume: "6"
+  issue: "1"
+  pages: "010341"
+  doi: "10.1103/PRXQuantum.6.010341"
+  arxiv: "2403.08195"
+  conferences:
+    - "QSim 2024"
+  arxiv_date: "2024-03-13"
+  sources:
+    - "https://arxiv.org/abs/2403.08195"
+
+- title: "Quantum routing with teleportation"
+  authors:
+    - "Dhruv Devulapalli"
+    - "Eddie Schoute"
+    - "Aniruddha Bapat"
+    - "Andrew M. Childs"
+    - "Alexey V. Gorshkov"
+  date: "2024-09-18"
+  venue: "Physical Review Research"
+  volume: "6"
+  issue: "3"
+  pages: "033313"
+  doi: "10.1103/PhysRevResearch.6.033313"
+  arxiv: "2204.04185"
+  conferences:
+    - "QCTIP 2022"
+  arxiv_date: "2022-04-08"
+  sources:
+    - "https://arxiv.org/abs/2204.04185"
+
+- title: "Implementing a fast unbounded quantum fanout gate using power-law interactions"
+  authors:
+    - "Andrew Y. Guo"
+    - "Abhinav Deshpande"
+    - "Su-Kuan Chu"
+    - "Zachary Eldredge"
+    - "Przemyslaw Bienias"
+    - "Dhruv Devulapalli"
+    - "Yuan Su"
+    - "Andrew M. Childs"
+    - "Alexey V. Gorshkov"
+  date: "2022-10-27"
+  venue: "Physical Review Research"
+  volume: "4"
+  issue: "4"
+  pages: "L042016"
+  doi: "10.1103/PhysRevResearch.4.L042016"
+  arxiv: "2007.00662"
+  conferences:
+    - "TQC 2021"
+  arxiv_date: "2020-07-01"
+  sources:
+    - "https://arxiv.org/abs/2007.00662"

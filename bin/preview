@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+if [ -x .local/gems/bin/bundle ]; then
+  export GEM_HOME="$PWD/.local/gems"
+  export GEM_PATH="$GEM_HOME:$(ruby -e 'puts Gem.default_path.join(":")')"
+  bundle_command="$PWD/.local/gems/bin/bundle"
+else
+  bundle_command=bundle
+fi
+if ! "$bundle_command" check >/dev/null 2>&1; then
+  "$bundle_command" install
+fi
+if [ "$#" -eq 0 ]; then
+  set -- serve --host 127.0.0.1 --port 4000 --livereload
+fi
+exec "$bundle_command" exec jekyll "$@"

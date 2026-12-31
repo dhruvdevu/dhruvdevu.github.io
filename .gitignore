@@ -1,0 +1,10 @@
+.DS_Store
+/README.md
+.bundle/
+.local/
+vendor/
+_site/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+*.log
